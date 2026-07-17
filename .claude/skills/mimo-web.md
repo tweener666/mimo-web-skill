@@ -1,6 +1,6 @@
 ---
 name: mimo-web
-description: 联网搜索与网页访问工具，通过 MiMo API 实现互联网搜索和网页内容抓取。
+description: 为通过 ccswitch 等工具接入 MiMo 等第三方模型的 Claude Code 补回联网搜索与网页访问能力。
 version: "1.0.0"
 ---
 

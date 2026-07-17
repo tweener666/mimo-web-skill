@@ -1,8 +1,12 @@
 # MiMo Web Skill 🔍
 
-> 通过 [MiMo API](https://mimo.mi.com) 为 [Claude Code](https://claude.ai/code) 添加联网搜索和网页访问能力。
+> 为通过 [ccswitch](https://github.com/nicepkg/ccswitch) 等工具接入第三方模型（如 [MiMo](https://mimo.mi.com)）的 Claude Code，补回联网搜索和网页访问能力。
 
-Claude Code 本身无法访问互联网。本项目利用小米 MiMo 模型的联网搜索 API，以 **Claude Code Skill** 的形式为 Claude 赋予实时搜索、网页抓取和联网问答的能力。
+## 背景
+
+Claude Code 原生支持联网搜索。但当你通过 **ccswitch** 等网关工具将 Claude Code 的后端切换为 MiMo 等第三方模型时，这些模型默认没有启用联网功能，导致 Claude 无法搜索互联网、无法获取实时信息。
+
+本项目利用 MiMo API 自带的 `web_search` 联网搜索能力，以 **Claude Code Skill** 的形式将其接入，让你的 Claude Code 重新拥有实时搜索、网页抓取和联网问答的能力。
 
 ## 功能
 
@@ -17,7 +21,7 @@ Claude Code 本身无法访问互联网。本项目利用小米 MiMo 模型的�
 ### 1. 克隆仓库
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mimo-web-skill.git
+git clone https://github.com/tweener666/mimo-web-skill.git
 cd mimo-web-skill
 ```
 
@@ -56,7 +60,7 @@ python tools/mimo_web.py ask "今天武汉天气怎么样"
 
 本项目内置了 Claude Code Skill 配置。在项目目录下启动 Claude Code 后，Claude 会自动加载 `.claude/skills/mimo-web.md`，在需要联网信息时自动调用这些工具。
 
-```
+```bash
 cd mimo-web-skill
 claude
 # 现在你可以问 Claude 需要联网才能回答的问题了
