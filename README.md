@@ -133,6 +133,14 @@ mimo-web-skill/
 - **必需**：`openai`、`python-dotenv`、`requests`
 - **可选**：`trafilatura`（更好的网页正文提取）、`beautifulsoup4`
 
+## Contributing
+
+Contributions are welcome! Feel free to open issues and pull requests.
+
+## Contributors
+
+- [tweener666](https://github.com/tweener666) — Creator & Maintainer
+
 ## 许可证
 
 [MIT License](LICENSE)
